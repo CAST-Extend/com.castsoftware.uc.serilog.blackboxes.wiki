@@ -121,7 +121,7 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication, after several private test of first target definition
-*  Define 12 target methods for LogForging
+*  Defines 14 target methods for LogForging
 
 ## Version 2.1.1 Release Notes
 * future release, based on feedback of previous ones
