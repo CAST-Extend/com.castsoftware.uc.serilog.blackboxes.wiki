@@ -27,7 +27,7 @@ This extension provides a blackbox file defining logging methods as target for *
 When your .NET application uses Serilog to write to log files.    
 
 How can one notice such a configuration is required ?
-When a Serilog method is listed in the JEE analysis log :    
+When a Serilog method is listed in the .Net analysis log :    
 
    
 
