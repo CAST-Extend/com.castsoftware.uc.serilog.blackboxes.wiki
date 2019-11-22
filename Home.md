@@ -127,3 +127,6 @@ none
 * Extention of definition to other methods of Serilog.ILogger as well as class Serilog.Log     
 * This should bring 95% coverage of this library    
 
+## Version 2.2.1 Release Notes
+* Fix on generic parameters : !!0, !!1 and !!2 defined as ref [rt.jar]T[]     
+
