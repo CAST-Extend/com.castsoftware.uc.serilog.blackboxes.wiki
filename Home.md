@@ -20,15 +20,14 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining logging methods as target for **CWE-117: Avoid Log forging vulnerabilities** as well as for link resolution inside the .NET analyzer.
+This extension provides a blackbox file defining logging methods as target for **CWE-117: Avoid Log forging vulnerabilities** as well as for C/S link resolution inside the .NET analyzer.     
 
 <a name="situation"></a>
 # In what situation should you install this extension?
 When your .NET application uses Serilog to write to log files.    
 
 How can one notice such a configuration is required ?
-When a Serilog method is listed in the .Net analysis log :    
-
+When a Serilog method is listed Framework detector report (section Import) or in the .Net analysis log or in Security Analyzer log.     
    
 
 List of supported libraries and classes (partial support) for the last release :    
@@ -36,11 +35,11 @@ List of supported libraries and classes (partial support) for the last release :
 | Library name             | namespace or class               | promoted in AIP since V. |
 | -------------------------|:-------------------------------- |:------------------------ |
 | Serilog                  | using Serilog;                   | not yet                  |
-| Serilog                  | method of class ILogger          | not yet                  |
-
+| Serilog                  | methods of interface ILogger      | not yet                  |
+| Serilog                  | methods of class Logger           | not yet                  |
 
 Upside (not yet supported) :      
-| Serilog                  | method of class Logger           | not yet                  |
+| Serilog                  | methods of Helper classe          | not yet                  |
 
 
 
@@ -121,8 +120,9 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication, after several private test of first target definition
-*  Defines 14 target methods for LogForging
+* Defines 14 target methods for LogForging - Interface Serilog.ILogger only      
 
-## Version 2.1.1 Release Notes
-* future release, based on feedback of previous ones
+## Version 2.2.0 Release Notes
+* Extention of definition to other methods of Serilog.ILogger as well as class Serilog.Log     
+* This should bring 95% coverage of this library    
 
