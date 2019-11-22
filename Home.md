@@ -39,11 +39,10 @@ List of supported libraries and classes (partial support) for the last release :
 | Serilog                  | methods of class Logger           | not yet                  |
 
 Upside (not yet supported) :      
-| Library name             | namespace or class               | status                   |
-| -------------------------|:-------------------------------- |:------------------------ |
-| Serilog                  | methods of Helper classe         | not yet defined          |
 
-
+| Library name             | namespace or class                                               | status   |
+| -------------------------|:---------------------------------------------------------------- |:-------- |
+| Serilog                  | methods of Helper class                                     | not yet defined| 
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
