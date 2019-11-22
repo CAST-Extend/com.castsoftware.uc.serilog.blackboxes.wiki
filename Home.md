@@ -39,7 +39,9 @@ List of supported libraries and classes (partial support) for the last release :
 | Serilog                  | methods of class Logger           | not yet                  |
 
 Upside (not yet supported) :      
-| Serilog                  | methods of Helper classe          | not yet                  |
+| Library name             | namespace or class               | status                   |
+| -------------------------|:-------------------------------- |:------------------------ |
+| Serilog                  | methods of Helper classe         | not yet defined          |
 
 
 
